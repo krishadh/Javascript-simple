@@ -1,2 +1,2 @@
-# Javascript-simpke
+# Javascript-simple
 new to js
